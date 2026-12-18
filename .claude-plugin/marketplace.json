@@ -1,0 +1,14 @@
+{
+  "name": "origin-financial",
+  "description": "Origin Financial plugins for Claude.",
+  "owner": {
+    "name": "Origin Financial"
+  },
+  "plugins": [
+    {
+      "name": "origin-financial",
+      "source": "./",
+      "description": "Ask Claude about your Origin net worth, spending, budget, recurring bills and investments."
+    }
+  ]
+}
