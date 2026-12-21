@@ -1,7 +1,7 @@
 {
   "name": "origin-financial",
   "displayName": "Origin Financial",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Connect your Origin account to ask questions about your finances. See how your net worth has changed, compare spending across categories, check your budget, and explore your investments.",
   "author": {
     "name": "Origin Financial",
@@ -18,7 +18,7 @@
     "spending",
     "investments"
   ],
-  "icon": "./assets/origin.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://support.useorigin.com/hc/en-us/articles/51216715110925",
   "documentationUrl": "https://support.useorigin.com/hc/en-us/articles/51216715110925",
   "privacyPolicyUrl": "https://useorigin.com/legal/privacy-policy#connected-ai-tools",

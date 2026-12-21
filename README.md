@@ -12,15 +12,9 @@ Connect your [Origin](https://useorigin.com/) account to Claude and ask question
   - `transaction-cleanup`: categories, rules, merchants, tags, splits and undo
   - `recurring-review`: bills, subscriptions and recurring income
 
-## Install
+## Get started
 
-In Claude, find Origin Financial in the directory and install it. In Claude Code, run:
-
-```
-/plugin install origin-financial --marketplace OriginFinancial/origin-claude-plugin
-```
-
-Then run `/mcp`, select **origin-financial** and choose **Authenticate** to sign in with your Origin account.
+Find Origin Financial in Claude's directory, add it, and sign in with your Origin account when Claude asks.
 
 ## Requirements
 
